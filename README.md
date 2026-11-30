@@ -43,6 +43,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/zh/) · [Read in English](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/slides/) ([sources](books/oeis-a112399-morken-first-divisor-sum/slides/)) · [Videos](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/films/) ([sources](books/oeis-a112399-morken-first-divisor-sum/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/mathesis-materials.json).
