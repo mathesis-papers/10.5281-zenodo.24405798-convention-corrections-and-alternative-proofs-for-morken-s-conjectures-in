@@ -41,15 +41,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/zh/) · [Read in English](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/oeis-a112399-morken-first-divisor-sum/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/oeis-a112399-morken-first-divisor-sum/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/slides/) ([sources](books/oeis-a112399-morken-first-divisor-sum/slides/)) · [Videos](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/oeis-a112399-morken-first-divisor-sum/films/) ([sources](books/oeis-a112399-morken-first-divisor-sum/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/oeis-a112399-morken-first-divisor-sum/slides/) ([sources](books/oeis-a112399-morken-first-divisor-sum/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/oeis-a112399-morken-first-divisor-sum/films/) ([sources](books/oeis-a112399-morken-first-divisor-sum/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/oeis-a112399-morken-first-divisor-sum/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24405798-convention-corrections-and-alternative-proofs-for-morken-s-conjectures-in/mathesis-materials.json).
 
 ## Book and formalization
 
